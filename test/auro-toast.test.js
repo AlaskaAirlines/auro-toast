@@ -900,6 +900,44 @@ describe("auro-toast — toast-close event", () => {
 // ---------------------------------------------------------------------------
 
 describe("auro-toast — auto-hide timer lifecycle", () => {
+  // Frameworks that set properties (React 19, Vue `.prop`) pass a quoted
+  // value through as a string, bypassing the attribute converter, so both
+  // forms must behave the same when set directly on the property.
+  for (const timeTilHide of [200, "200"]) {
+    it(`hides after timeTilHide set as a ${typeof timeTilHide} property`, async () => {
+      const clock = sinon.useFakeTimers();
+
+      try {
+        const el = await fixture(html`
+          <auro-toast visible>Timed</auro-toast>
+        `);
+
+        let toastCloseCount = 0;
+        el.addEventListener("toast-close", () => { toastCloseCount += 1; });
+
+        el.timeTilHide = timeTilHide;
+        await elementUpdated(el);
+
+        const toastContainer = el.shadowRoot.querySelector(".toastContainer");
+
+        // Just short of the 200ms delay, the toast is still showing.
+        clock.tick(199);
+        expect(toastContainer.classList.contains("hidden")).to.be.false;
+
+        // At 200ms fadeOutToast() runs, well before the 5000ms default.
+        clock.tick(1);
+        expect(toastContainer.classList.contains("hidden")).to.be.true;
+
+        // Advance past the 300ms fade-out duration.
+        clock.tick(300);
+        expect(toastCloseCount).to.equal(1);
+        expect(el.visible).to.be.false;
+      } finally {
+        clock.restore();
+      }
+    });
+  }
+
   it("re-arms auto-hide after being disconnected and reconnected to the DOM", async () => {
     const clock = sinon.useFakeTimers();
 
