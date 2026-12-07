@@ -182,6 +182,7 @@ export class AuroToast extends LitElement {
 
       /**
        * Sets how long, in milliseconds, the toast stays visible before it hides. Has no effect on error toasts or when `disableAutoHide` is set.
+       * @type {number | `${number}`}
        * @default 5000
        */
       timeTilHide: {
