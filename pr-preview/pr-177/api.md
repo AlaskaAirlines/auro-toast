@@ -87,6 +87,8 @@ Shows `auro-toast` elements in a stack fixed to the bottom of the screen and ann
 | --------- | -------- | --------------------------------------------------------------- |
 | (default) | ui       | The `auro-toast` elements to stack at the bottom of the screen. |
 <!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../docs/pages/examples.md) -->
+<!-- The below content is automatically added from ./../docs/pages/examples.md -->
 
 ## Basic
 
@@ -94,14 +96,14 @@ Shows `auro-toast` elements in a stack fixed to the bottom of the screen and ann
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/basic.html) -->
 <!-- The below content is automatically added from ./../apiExamples/basic.html -->
 <auro-button id="basicToastBtn">
-    Show default notification
+  Show default notification
 </auro-button>
 <!--
-  NOTE: The manually added style is NOT necessary for use,
-  Demo purposes ONLY!
-  -->
+NOTE: The manually added style is NOT necessary for use,
+Demo purposes ONLY!
+-->
 <auro-toast style="display: block; margin: 0.5rem 0;" id="basicToast">
-    Default notification with no error type.
+  Default notification with no error type.
 </auro-toast>
 <!-- AURO-GENERATED-CONTENT:END -->
 </div>
@@ -109,7 +111,6 @@ Shows `auro-toast` elements in a stack fixed to the bottom of the screen and ann
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/basic.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-button id="basicToastBtn"&gt;
   Show default notification
 &lt;/auro-button&gt;
@@ -133,10 +134,10 @@ Use the `disableAutoHide` attribute to prevent the toast from automatically dism
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/disable-auto-hide.html) -->
 <!-- The below content is automatically added from ./../apiExamples/disable-auto-hide.html -->
 <auro-button id="disableHideToastBtn">
-    Show default notification
+  Show default notification
 </auro-button>
 <auro-toast disableAutoHide style="display: block; margin: 0.5rem 0;" id="disableHideToast">
-    Default notification with no error type.
+  Default notification with no error type.
 </auro-toast>
 <!-- AURO-GENERATED-CONTENT:END -->
 </div>
@@ -144,7 +145,6 @@ Use the `disableAutoHide` attribute to prevent the toast from automatically dism
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/disable-auto-hide.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/disable-auto-hide.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-button id="disableHideToastBtn"&gt;
   Show default notification
 &lt;/auro-button&gt;
@@ -169,7 +169,6 @@ Use the `noIcon` attribute to hide the icon.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/no-icon.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/no-icon.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-button id="noIconBtn"&gt; Show toast with no icon &lt;/auro-button&gt;
 &lt;auro-toast id="noIcon" noIcon style="display: block; margin: 0.5rem 0;"&gt; Default toast. &lt;/auro-toast&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
@@ -183,10 +182,10 @@ Use the `timeTilHide` attribute to set how long, in milliseconds, the toast stay
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/time-til-hide.html) -->
 <!-- The below content is automatically added from ./../apiExamples/time-til-hide.html -->
 <auro-button id="timeTilHideToastBtn">
-    Show default notification
+  Show default notification
 </auro-button>
 <auro-toast timeTilHide="1000" style="display: block; margin: 0.5rem 0;" id="timeTilHideToast">
-    Default notification with no error type.
+  Default notification with no error type.
 </auro-toast>
 <!-- AURO-GENERATED-CONTENT:END -->
 </div>
@@ -194,7 +193,6 @@ Use the `timeTilHide` attribute to set how long, in milliseconds, the toast stay
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/time-til-hide.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/time-til-hide.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-button id="timeTilHideToastBtn"&gt;
   Show default notification
 &lt;/auro-button&gt;
@@ -214,22 +212,22 @@ Use `variant` to set the toast's color and icon: `success`, `error`, or `custom`
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/variant.html) -->
 <!-- The below content is automatically added from ./../apiExamples/variant.html -->
 <auro-button id="defaultVariantBtn">
-    Show default toast
+  Show default toast
 </auro-button>
 <auro-toast id="defaultVariant" style="display: block; margin: 0.5rem 0;">
-    Default toast.
+  Default toast.
 </auro-toast>
 <auro-button id="errorVariantBtn">
-    Show error toast
+  Show error toast
 </auro-button>
 <auro-toast id="errorVariant" variant="error" style="display: block; margin: 0.5rem 0;">
-    Unable to add lap infant. Please try again.
+  Unable to add lap infant. Please try again.
 </auro-toast>
 <auro-button id="successVariantBtn">
-    Show success toast
+  Show success toast
 </auro-button>
 <auro-toast id="successVariant" variant="success" style="display: block; margin: 0.5rem 0;">
-    Successfully added lap infant.
+  Successfully added lap infant.
 </auro-toast>
 <!-- AURO-GENERATED-CONTENT:END -->
 </div>
@@ -237,7 +235,6 @@ Use `variant` to set the toast's color and icon: `success`, `error`, or `custom`
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/variant.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/variant.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-button id="defaultVariantBtn"&gt;
   Show default toast
 &lt;/auro-button&gt;
@@ -292,7 +289,6 @@ You can customize a toast in several ways:
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/custom-toast.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/custom-toast.html -->
-
 <pre class="language-html"><code class="language-html">&lt;!-- icon variant --&gt;
 &lt;auro-button id="customizedToastBtn"&gt;
   Show customized notification
@@ -319,10 +315,10 @@ Add the `visible` attribute to show the toast. The toast removes it when it clos
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../apiExamples/visible.html) -->
 <!-- The below content is automatically added from ./../apiExamples/visible.html -->
 <auro-button id="visibleToastBtn">
-    Set visible to true
+  Set visible to true
 </auro-button>
 <auro-toast id="visibleToast" style="display: block; margin: 0.5rem 0;">
-    Default toast.
+  Default toast.
 </auro-toast>
 <!-- AURO-GENERATED-CONTENT:END -->
 </div>
@@ -330,7 +326,6 @@ Add the `visible` attribute to show the toast. The toast removes it when it clos
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/visible.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/visible.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-button id="visibleToastBtn"&gt;
   Set visible to true
 &lt;/auro-button&gt;
@@ -349,31 +344,31 @@ When someone closes a toast with the close button, focus returns to the element 
 <!-- The below content is automatically added from ./../apiExamples/trigger.html -->
 <p>Use the <code>trigger</code> attribute to pass the <code>id</code> of the element that opened the toast. When someone closes the toast with its close button, focus returns to that element.</p>
 <auro-button id="triggerAttrBtn">
-    Show notification
+  Show notification
 </auro-button>
 <!--
-  NOTE: The manually added style is NOT necessary for use,
-  Demo purposes ONLY!
-  -->
+NOTE: The manually added style is NOT necessary for use,
+Demo purposes ONLY!
+-->
 <auro-toast style="display: block; margin: 0.5rem 0;" id="triggerAttrToast" trigger="triggerAttrBtn" disableAutoHide>
-    Flight booked successfully.
+  Flight booked successfully.
 </auro-toast>
 <p>Use the <code>triggerElement</code> property to pass a direct reference to the element that opened the toast. Useful when an <code>id</code> is not available or when working programmatically.</p>
 <auro-button id="triggerPropBtn">
-    Show notification
+  Show notification
 </auro-button>
 <auro-toast style="display: block; margin: 0.5rem 0;" id="triggerPropToast" disableAutoHide>
-    Flight booked successfully.
+  Flight booked successfully.
 </auro-toast>
 <p>When both <code>trigger</code> and <code>triggerElement</code> are set, <code>trigger</code> takes precedence. In this example, <code>triggerElement</code> points to the second button but <code>trigger</code> points to the first, so focus returns to the first button on close.</p>
 <auro-button id="triggerPrecedenceBtn1">
-    Button 1 (<code>trigger</code> attribute target)
+  Button 1 (<code>trigger</code> attribute target)
 </auro-button>
 <auro-button id="triggerPrecedenceBtn2">
-    Button 2 (<code>triggerElement</code> target, ignored)
+  Button 2 (<code>triggerElement</code> target, ignored)
 </auro-button>
 <auro-toast style="display: block; margin: 0.5rem 0;" id="triggerPrecedenceToast" trigger="triggerPrecedenceBtn1" disableAutoHide>
-    Flight booked successfully.
+  Flight booked successfully.
 </auro-toast>
 <!-- AURO-GENERATED-CONTENT:END -->
 </div>
@@ -381,7 +376,6 @@ When someone closes a toast with the close button, focus returns to the element 
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/trigger.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/trigger.html -->
-
 <pre class="language-html"><code class="language-html">&lt;p&gt;Use the &lt;code&gt;trigger&lt;/code&gt; attribute to pass the &lt;code&gt;id&lt;/code&gt; of the element that opened the toast. When someone closes the toast with its close button, focus returns to that element.&lt;/p&gt;
 &#10;&lt;auro-button id="triggerAttrBtn"&gt;
   Show notification
@@ -413,7 +407,6 @@ Demo purposes ONLY!
 <!-- AURO-GENERATED-CONTENT:END -->
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/trigger.js) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/trigger.js -->
-
 <pre class="language-js"><code class="language-js">/* eslint-disable jsdoc/require-jsdoc */
 &#10;export function initTriggerExample() {
   // trigger attribute — pass element id as a string
@@ -476,7 +469,6 @@ Use `<auro-toaster>` to show several toasts at once. It displays them at the bot
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/multiple-toasts.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/multiple-toasts.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-button id="multiToastBtn-default"&gt;Show default toast&lt;/auro-button&gt;
 &lt;auro-button id="multiToastBtn-error"&gt;Show error toast&lt;/auro-button&gt;
 &lt;auro-button id="multiToastBtn-success"&gt;Show success toast&lt;/auro-button&gt;
@@ -506,7 +498,6 @@ Use `<auro-toaster>` to add toasts with JavaScript while the page runs. It displ
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/dynamic-toasts.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/dynamic-toasts.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-button id="dynamicToastBtn-default"&gt;Show default toast&lt;/auro-button&gt;
 &lt;auro-button id="dynamicToastBtn-error"&gt;Show error toast&lt;/auro-button&gt;
 &lt;auro-button id="dynamicToastBtn-success"&gt;Show success toast&lt;/auro-button&gt;
@@ -515,7 +506,6 @@ Use `<auro-toaster>` to add toasts with JavaScript while the page runs. It displ
 <!-- AURO-GENERATED-CONTENT:END -->
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/dynamic-toasts.js) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/dynamic-toasts.js -->
-
 <pre class="language-js"><code class="language-js">/* eslint-disable jsdoc/require-jsdoc */
 &#10;const toastDefs = [
   { id: "dynamicToast-default", variant: null, message: "Default toast.", btnId: "dynamicToastBtn-default" },
@@ -576,13 +566,11 @@ Use a persistent container, such as a `div`, with `aria-live="polite"` or `aria-
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/standalone-toast.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/standalone-toast.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-button id="standaloneToastBtn"&gt;Show toast&lt;/auro-button&gt;
 &#10;&lt;div id="standaloneContainer" aria-live="polite" aria-atomic="false"&gt;&lt;/div&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/standalone-toast.js) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/standalone-toast.js -->
-
 <pre class="language-js"><code class="language-js">/* eslint-disable jsdoc/require-jsdoc */
 &#10;export function initStandaloneToastExample() {
   const container = document.querySelector("#standaloneContainer");
@@ -603,7 +591,6 @@ Restyle the component by changing the values of the following custom properties.
 
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
 <!-- The below code snippet is automatically added from ./../src/styles/tokens.scss -->
-
 <pre class="language-scss"><code class="language-scss">@use "@aurodesignsystem/design-tokens/dist/themes/alaska/SCSSVariables--alaska" as v;
 &#10;:host {
   --ds-auro-toast-close-button-hover-container-color: var(--ds-advanced-color-button-tertiary-background-hover, #{v.$ds-advanced-color-button-tertiary-background-hover});
@@ -611,4 +598,5 @@ Restyle the component by changing the values of the following custom properties.
   --ds-auro-toast-icon-color: var(--ds-basic-color-texticon-inverse, #{v.$ds-basic-color-texticon-inverse});
   --ds-auro-toast-text-color: var(--ds-basic-color-texticon-inverse, #{v.$ds-basic-color-texticon-inverse});
 }</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
 <!-- AURO-GENERATED-CONTENT:END -->
