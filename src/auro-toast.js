@@ -208,6 +208,7 @@ export class AuroToast extends LitElement {
        * Sets the element that opened the toast, so focus returns to it when someone closes the toast with its close button.
        * Use `trigger` instead to set it with an `id` in markup. `trigger` takes precedence when both are set.
        * @type {HTMLElement}
+       * @category a11y
        */
       triggerElement: {
         type: Object,
