@@ -15,15 +15,15 @@ Shows a short, temporary message, such as a confirmation or an error.
 
 ### Properties and attributes
 
-| Properties      | Attributes      | Modifiers | Type                             | Default | Description                                                                                                                                                                                                                                                                 |
-| --------------- | --------------- | --------- | -------------------------------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| disableAutoHide | disableautohide |           | boolean                          |         | Stops the toast from hiding on its own, even when `timeTilHide` is set. People can still close it with the close button.                                                                                                                                                    |
-| noIcon          | noicon          |           | boolean                          |         | Hides the icon at the start of the toast, including a custom icon.                                                                                                                                                                                                          |
-| timeTilHide     | timetilhide     |           | number \| `${number}`            | `5000`  | Sets how long, in milliseconds, the toast stays visible before it hides. Has no effect on error toasts or when `disableAutoHide` is set.                                                                                                                                    |
-| trigger         | trigger         |           | string                           |         | Sets the `id` of the element that opened the toast, so focus returns to it when someone closes the toast with its close button.<br>Takes precedence over `triggerElement` when both are set and an element has this `id`.                                                   |
-| triggerElement  |                 |           | HTMLElement                      |         | Sets the element that opened the toast, so focus returns to it when someone closes the toast with its close button.<br>Use `trigger` instead to set it with an `id` in markup. `trigger` takes precedence when both are set.                                                |
-| variant         | variant         |           | `error` \| `success` \| `custom` |         | Sets the toast's color and icon. Use `success` to confirm that something worked, `error` to report a problem, and `custom` to show your own icon (a child with `slot="customSvg"`).<br>Error toasts don't hide on their own, and any other value shows an information icon. |
-| visible         | visible         |           | boolean                          |         | Shows the toast. The toast sets this back to `false` when it closes, whether it hides on its own or someone uses the close button.                                                                                                                                          |
+| Properties      | Attributes      | Modifiers | Type                             | Default | Category | Description                                                                                                                                                                                                                                                                 |
+| --------------- | --------------- | --------- | -------------------------------- | ------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| disableAutoHide | disableautohide |           | boolean                          |         | behavior | Stops the toast from hiding on its own, even when `timeTilHide` is set. People can still close it with the close button.                                                                                                                                                    |
+| timeTilHide     | timetilhide     |           | number \| `${number}`            | `5000`  | behavior | Sets how long, in milliseconds, the toast stays visible before it hides. Has no effect on error toasts or when `disableAutoHide` is set.                                                                                                                                    |
+| visible         | visible         |           | boolean                          |         | behavior | Shows the toast. The toast sets this back to `false` when it closes, whether it hides on its own or someone uses the close button.                                                                                                                                          |
+| noIcon          | noicon          |           | boolean                          |         | ui       | Hides the icon at the start of the toast, including a custom icon.                                                                                                                                                                                                          |
+| variant         | variant         |           | `error` \| `success` \| `custom` |         | ui       | Sets the toast's color and icon. Use `success` to confirm that something worked, `error` to report a problem, and `custom` to show your own icon (a child with `slot="customSvg"`).<br>Error toasts don't hide on their own, and any other value shows an information icon. |
+| trigger         | trigger         |           | string                           |         | a11y     | Sets the `id` of the element that opened the toast, so focus returns to it when someone closes the toast with its close button.<br>Takes precedence over `triggerElement` when both are set and an element has this `id`.                                                   |
+| triggerElement  |                 |           | HTMLElement                      |         | a11y     | Sets the element that opened the toast, so focus returns to it when someone closes the toast with its close button.<br>Use `trigger` instead to set it with an `id` in markup. `trigger` takes precedence when both are set.                                                |
 
 ### Methods
 
@@ -40,10 +40,10 @@ Shows a short, temporary message, such as a confirmation or an error.
 
 ### Slots
 
-| Name      | Description                                                                                        |
-| --------- | -------------------------------------------------------------------------------------------------- |
-| (default) | The message shown in the toast.                                                                    |
-| customSvg | The icon to show with `variant="custom"`. Give a meaningful icon a description for screen readers. |
+| Name      | Category | Description                                                                                        |
+| --------- | -------- | -------------------------------------------------------------------------------------------------- |
+| (default) | ui       | The message shown in the toast.                                                                    |
+| customSvg | ui       | The icon to show with `variant="custom"`. Give a meaningful icon a description for screen readers. |
 
 ### CSS shadow parts
 
@@ -84,6 +84,6 @@ Shows `auro-toast` elements in a stack fixed to the bottom of the screen and ann
 
 ### Slots
 
-| Name      | Description                                                     |
-| --------- | --------------------------------------------------------------- |
-| (default) | The `auro-toast` elements to stack at the bottom of the screen. |
+| Name      | Category | Description                                                     |
+| --------- | -------- | --------------------------------------------------------------- |
+| (default) | ui       | The `auro-toast` elements to stack at the bottom of the screen. |

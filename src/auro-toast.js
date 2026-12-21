@@ -46,8 +46,8 @@ const FADE_OUT_DURATION = 300;
  * @summary A short, temporary message with success, error, and custom styles that can hide on its own.
  * @customElement auro-toast
  *
- * @slot - The message shown in the toast.
- * @slot customSvg - The icon to show with `variant="custom"`. Give a meaningful icon a description for screen readers.
+ * @slot - The message shown in the toast. {@category ui}
+ * @slot customSvg - The icon to show with `variant="custom"`. Give a meaningful icon a description for screen readers. {@category ui}
  * @csspart type-icon - The icon at the start of the toast. Not rendered when `noIcon` is set.
  * @csspart close-button - The button that closes the toast.
  * @cssprop --ds-auro-toast-container-color - Background color of the toast.
@@ -164,6 +164,7 @@ export class AuroToast extends LitElement {
 
       /**
        * Stops the toast from hiding on its own, even when `timeTilHide` is set. People can still close it with the close button.
+       * @category behavior
        */
       disableAutoHide: {
         type: Boolean,
@@ -173,6 +174,7 @@ export class AuroToast extends LitElement {
 
       /**
        * Hides the icon at the start of the toast, including a custom icon.
+       * @category ui
        */
       noIcon: {
         type: Boolean,
@@ -184,6 +186,7 @@ export class AuroToast extends LitElement {
        * Sets how long, in milliseconds, the toast stays visible before it hides. Has no effect on error toasts or when `disableAutoHide` is set.
        * @type {number | `${number}`}
        * @default 5000
+       * @category behavior
        */
       timeTilHide: {
         type: Number,
@@ -194,6 +197,7 @@ export class AuroToast extends LitElement {
       /**
        * Sets the `id` of the element that opened the toast, so focus returns to it when someone closes the toast with its close button.
        * Takes precedence over `triggerElement` when both are set and an element has this `id`.
+       * @category a11y
        */
       trigger: {
         type: String,
@@ -204,6 +208,7 @@ export class AuroToast extends LitElement {
        * Sets the element that opened the toast, so focus returns to it when someone closes the toast with its close button.
        * Use `trigger` instead to set it with an `id` in markup. `trigger` takes precedence when both are set.
        * @type {HTMLElement}
+       * @category a11y
        */
       triggerElement: {
         type: Object,
@@ -214,6 +219,7 @@ export class AuroToast extends LitElement {
        * Sets the toast's color and icon. Use `success` to confirm that something worked, `error` to report a problem, and `custom` to show your own icon (a child with `slot="customSvg"`).
        * Error toasts don't hide on their own, and any other value shows an information icon.
        * @type {'error' | 'success' | 'custom'}
+       * @category ui
        */
       variant: {
         type: String,
@@ -222,6 +228,7 @@ export class AuroToast extends LitElement {
 
       /**
        * Shows the toast. The toast sets this back to `false` when it closes, whether it hides on its own or someone uses the close button.
+       * @category behavior
        */
       visible: {
         type: Boolean,
